@@ -1,0 +1,137 @@
+/* Général */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Navigation */
+nav {
+    background-color: #333;
+    padding: 10px 0;
+}
+nav ul.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+nav ul.menu li {
+    display: inline-block;
+    margin: 0 15px;
+}
+nav ul.menu li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav ul.menu li a:hover {
+    color: #ff5722;
+}
+
+/* Image */
+.profile-img {
+    width: 200px;
+    border-radius: 50%;
+    margin: 20px 0;
+}
+
+/* Compétences */
+.skills {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+.skills li {
+    display: inline-block;
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: transform 0.3s, background-color 0.3s;
+}
+.skills li:hover {
+    transform: scale(1.1);
+    background-color: #45a049;
+}
+
+/* Formulaire */
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+form input, form textarea {
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+.contact-btn {
+    background-color: #ff5722;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s, background-color 0.3s;
+}
+.contact-btn:hover {
+    background-color: #e64a19;
+    transform: scale(1.05);
+}
+/* RESPONSIVE MOBILE */
+@media (max-width: 768px) {
+
+    /* MENU */
+    nav ul.menu li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    /* IMAGE */
+    .profile-img {
+        width: 120px;
+    }
+
+    /* TEXTE */
+    h1 {
+        font-size: 24px;
+    }
+
+    p {
+        font-size: 14px;
+        padding: 0 10px;
+    }
+
+    /* COMPÉTENCES */
+    .skills li {
+        display: block;
+        margin: 10px auto;
+        width: 80%;
+    }
+
+    /* PORTFOLIO */
+    .projects {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .project-card {
+        width: 90%;
+    }
+
+    /* FORMULAIRE */
+    form {
+        width: 90%;
+    }
+
+    input, textarea {
+        width: 100%;
+    }
+}
